@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 37c96f21ac92d0844ba9e5031dce60bb, type: 3}
+  m_Name: SoundBank
+  m_EditorClassIdentifier: PrismBlocks.Runtime::PrismBlocks.Audio.SoundBank
+  click: {fileID: 8300000, guid: f3eff40a0cee08b44b494f548acf6ef2, type: 3}
+  pickUp: {fileID: 8300000, guid: 48546e76a4aafb8478c4cdd731e0509b, type: 3}
+  place: {fileID: 8300000, guid: 4fbf41bec86a2ad4c9610c73b740b405, type: 3}
+  invalid: {fileID: 8300000, guid: 5c658cf3fe44fab45a98b606f316e589, type: 3}
+  clear: {fileID: 8300000, guid: 1224f7a759340ab4081c9270664e2ec8, type: 3}
+  spectrum: {fileID: 8300000, guid: 48a69be26ffde1b46ba7cc2c368f1553, type: 3}
+  refraction: {fileID: 8300000, guid: 717e8e427f124fe4283e497ca9382798, type: 3}
+  charged: {fileID: 8300000, guid: c1719766e1b493448bd511371834b613, type: 3}
+  gameOver: {fileID: 8300000, guid: 2afe8d7d97b14a34c8b8ae45958536b6, type: 3}
+  newBest: {fileID: 8300000, guid: 8364bb7e4482a7d40a8cd34b1d97a1b7, type: 3}
+  masterVolume: 0.8

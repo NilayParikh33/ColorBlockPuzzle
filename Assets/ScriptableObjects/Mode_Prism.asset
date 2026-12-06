@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b41d7d7baa38d15468029a093d633413, type: 3}
+  m_Name: Mode_Prism
+  m_EditorClassIdentifier: PrismBlocks.Runtime::PrismBlocks.Configuration.GameConfig
+  modeId: prism
+  displayName: Prism Mode
+  rules:
+    Scoring:
+      PointsPerCell: 1
+      LineClearBase: 80
+      ComboStepPercent: 100
+      MaxComboMultiplierPercent: 1000
+      ComboBreakAfterMisses: 3
+      PerfectClearBonus: 2000
+    Generator:
+      Stages:
+      - MinScore: 0
+        EasyWeight: 62
+        MediumWeight: 33
+        HardWeight: 5
+      - MinScore: 10000
+        EasyWeight: 48
+        MediumWeight: 40
+        HardWeight: 12
+      - MinScore: 30000
+        EasyWeight: 38
+        MediumWeight: 42
+        HardWeight: 20
+      - MinScore: 60000
+        EasyWeight: 30
+        MediumWeight: 42
+        HardWeight: 28
+      - MinScore: 120000
+        EasyWeight: 25
+        MediumWeight: 40
+        HardWeight: 35
+      MaxDealAttempts: 24
+      GuaranteeSolvableTrayUntilScore: 15000
+      SolverNodeBudget: 20000
+      CrowdedBoardFillPercent: 60
+      CrowdedHardWeightPercent: 40
+      ColorCount: 7
+    Prism:
+      SpectrumEnabled: 1
+      SpectrumMinColors: 6
+      SpectrumBonusPercent: 200
+      RefractionEnabled: 1
+      MeterMax: 100
+      ChargePerLine: 10
+      ChargePerSpectrumLine: 15
